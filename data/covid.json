@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "covid_1",
+    "scenario": "",
+    "statement": "Convalescent covid-19 patients are resistant to endothelial dysfunction due to persistent immune activation",
+    "additional_sentences": [
+      "Convalescent patients had elevated circulating endothelial cells (CECs), and those with underlying cardiovascular risk had more pronounced endothelial activation hallmarks (ICAM1, P-selectin or CX3CL1) expressed by CECs. Several proinflammatory and activated T lymphocyte-associated cytokines correlated positively with CEC measures, implicating cytokine-driven endothelial dysfunction."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_2",
+    "scenario": "",
+    "statement": "Sars-coronavirus-1 open reading frame-8b triggers intracellular stress pathways and activates nlrp3 inflammasomes",
+    "additional_sentences": [
+      "Here, we identify several mechanisms by which a SARS-CoV open reading frame (ORF) activates intracellular stress pathways and targets the innate immune response."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_3",
+    "scenario": "",
+    "statement": "Uv-emitting bat lights found to kill coronavirus efficiently and cheaply.",
+    "additional_sentences": [
+      "In a recent study, researchers found that UV light-emitting diodes (LEDs) can quickly and effectively kill the human coronavirus HCoV-OC43. A new study suggests the novel coronavirus can be killed cheaply and efficiently by ultraviolet light-emitting diodes (UV-LEDs). LED lights found to kill coronavirus efficiently, quickly, and cheaply  \"We discovered that it is quite simple to kill the coronavirus using LED bulbs that radiate ultraviolet light. In the study, the researchers found a range of wavelengths at which UV-LEDs effectively kill coronaviruses."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_4",
+    "scenario": "",
+    "statement": "96 % of covid-19 patients died in beacon pharma's favipira trial",
+    "additional_sentences": [
+      "Daily Sun : XXXX- for-Covid19-treatment 5. The Business Standard : XXXX- chronicle/covid-19-bangladesh/96-covid-19-patients-recover-beacon-pharmas- favipira-trial By BPL"
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_5",
+    "scenario": "",
+    "statement": "Comment on analysis of hospital traffic and search engine data in wuhan china indicates early disease activity in the fall of 2011 by nsoesie et al.",
+    "additional_sentences": [
+      "Analysis of hospital traffic and search engine data in Wuhan China indicates early disease activity in the Fall of 2019 (2020). It would have been interesting (and possibly much more convincing) to have seen control analyses of other Chinese cities outside of the Hubei region.  Analysis of hospital traffic and search engine data in Wuhan China indicates early disease activity in the Fall of 2019 by Nsoesie et al is posted on the Harvard website . analysed vehicle counts in hospital parking lots and internet search trends, and suggested that the COVID-19 outbreak might have started in Wuhan, China as early as August 2019."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_6",
+    "scenario": "",
+    "statement": "Alberta cares all public gatherings of more than 250 people and asks all those returning from other countries self-isolate for 14 days.",
+    "additional_sentences": [
+      "The risk of waiting is greater than the risk of implementing these measures now. All Albertans returning to the country are asked to self-isolate for 14 days after they return, no matter what country they visited. Albertas top doctor announced Thursday afternoon that a ban is now in place for all public gatherings of 250 or more people. All Albertans outside the country are asked to self-isolate for 14 days once they return, no matter which country they visited. The government has asked all those arriving in Canada from any international destination to self-isolate for 14 days. All Albertans returning to the country are asked to self-isolate for 14 days after they return, no matter what country they visited."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_7",
+    "scenario": "",
+    "statement": "5 x-linked agammaglobulinemia patients develop pneumonia as covid-19 manifestation but recover",
+    "additional_sentences": [
+      "Therefore, we evaluated the outcome of SARS-CoV-2 infection in patients with inborn errors of immunity (IEI) such as X-linked agammaglobulinemia (XLA). Longitudinal high-throughput TCR repertoire profiling reveals the dynamics of T-cell memory formation after mild COVID-19 infection. Results: We describe two patients with X-linked agammaglobulinemia (XLA) aged 34 and 26 years with complete absence of B cells from peripheral blood who developed COVID-19, as diagnosed by SARS-CoV-2 detection by nasopharyngeal swab, while receiving immunoglobulin infusions."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_8",
+    "scenario": "",
+    "statement": "Research by tennessee scientists at oak ridge labs on existing drug compounds via supercomputing could combat coronavirus .",
+    "additional_sentences": [
+      "Oak Ridge National Laboratory scientists have focused the power of the world's fastest supercomputer to search for an existing drug that can prevent the new coronavirus from penetrating human cells. The Oak Ridge National Laboratory in Tennessee (one member of the consortium) is using its supercomputers to look for compounds already on the market that might foil the virus. Oak Ridge National Laboratory, where Summit is housed, recently granted researchers emergency computation time to run through a database of existing drug compounds to see which combinations might prevent cell infection of COVID-19."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_9",
+    "scenario": "",
+    "statement": "Sars-cov-2 antibody responses do better predict covid-19 disease severity",
+    "additional_sentences": [
+      "Cross reactivity was not detected in specimens with antinuclear antibodies and rheumatoid factor, or cases with previous diagnosis of viral infection including human coronavirus."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_10",
+    "scenario": "",
+    "statement": "Serological surveys in reunion island of the first hospitalized patients revealed that long-lived immunoglobulin g antibodies specific against sars-cov2 virus are rapidly produced in severe cases",
+    "additional_sentences": [
+      "In conclusion, serological testing may be helpful for the diagnosis of patients with negative RT-PCR results and for the identification of asymptomatic cases. Serological surveys were thoroughly performed over 2 month period by assessing IgG and IgM responses by immunofluorescence, immunoblot, Western blot and conventional ELISA using clinical RUN isolates of SARS-CoV-2 immobilized on 96 well plates. While the IgM and, unexpectedly, the IgG responses were readily detected early during the course of the disease (5-7 days post-first symptoms), our results (n=3-5 and over the full dilution set of the plasma 1/200 to 1/12800) demonstrated a significant decrease (over 2.5-fold) of IgG levels in severe (ICU) hospitalized patients (exemplified in patient 1) by WB and ELISA."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_11",
+    "scenario": "",
+    "statement": "Evidence is used to support vitamin d's role in treatment and prevention.",
+    "additional_sentences": [
+      "Experts have reached no firm consensus on whether vitamin D can help prevent MS given the lack of clinical trial evidence. In contrast to the observational studies, clinical trials have provided little support for the hypothesis that supplemental vitamin D reduces the risk of CVD or CVD mortality. Finally, NICE may be unlikely to recommend vitamin D supplementation on the basis of a trial that has no clear placebo arm. No studies have examined whether such screening for vitamin D deficiency results in improved health outcomes. However, clinical trials do not support a cause-and-effect relationship between vitamin D and weight loss."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_12",
+    "scenario": "",
+    "statement": "Beta-thalassemia may protect against covid 19",
+    "additional_sentences": [
+      "COVID-19: beta-thalassemia subjects immunised ? A study has showed a heme attack on the 1-beta chain of haemoglobin by COVID-19."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_13",
+    "scenario": "",
+    "statement": "Specific immunity thresholds for sars-cov-2 estimated from unfolding epidemics",
+    "additional_sentences": [
+      "We emphasize that the classical formula, 1  1/ R 0, remains applicable to describe herd immunity thresholds for random vaccination, but not for immunity induced by infection which is naturally selective. Herd immunity thresholds are then calculated as 1  (1/ R 0)1/(1+ CV 2) or 1  (1/ R 0)1/(1+2 CV 2), depending on whether variation is on susceptibility or exposure. These findings have profound consequences for the governance of the current pandemic given that some populations may be close to achieving herd immunity despite being under more or less strict social distancing measures."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_14",
+    "scenario": "",
+    "statement": "Esc council on hypertension says ace-i and arbs do not increase covid-19 mortality",
+    "additional_sentences": [
+      "\"This speculation about the safety of ACE-i or ARB treatment in relation to COVID-19 does not have a sound scientific basis or evidence to support it. The Council on Hypertension strongly recommends that physicians and patients should continue treatment with their usual anti-hypertensive therapy because there is no clinical or scientific evidence to suggest they cause any harm in COVID-19 infections. Despite some early report theorizing these drugs might play a role to increase COVID-19 mortality, the Council on Hypertension of the ESC pointed out the lack of any evidence supporting harmful effect of ACE-I and ARB in the context of the pandemic COVID-19 outbreak."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_15",
+    "scenario": "",
+    "statement": "Covid-19 induces a hyperactive phenotype in circulating platelets",
+    "additional_sentences": [
+      "Circulating levels of PF4, sP-selectin levels and TPO are significantly elevated in COVID-19. Moreover, we have determined that COVID-19 patients possess hyperactive circulating platelets. Strikingly, agonist-induced ADP release was dramatically higher in COVID-19 patients compared with non-COVID-19 hospitalized patients and circulating levels of PF4, sP-selectin and TPO were also significantly elevated in COVID-19."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_16",
+    "scenario": "",
+    "statement": "Thromboembolic events and no heparin resistance in patients infected with sars-cov-2",
+    "additional_sentences": [
+      "Antifactor Xa levels vs. activated partial thromboplastin time for monitoring unfractionated heparin. Thota R, Ganti AK, Subbiah S. Apparent heparin resistance in a patient with infective endocarditis secondary to elevated factor VIII levels."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_17",
+    "scenario": "",
+    "statement": "Aggregated mobility data could help fight covid-19",
+    "additional_sentences": [
+      "When aggregated, these data can help refine interventions by providing near real-time information about changes in patterns of human movement."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_18",
+    "scenario": "",
+    "statement": "Pyridoxal 5'- inability to mitigate immune dysregulation and coagulopathy in covid-19",
+    "additional_sentences": [
+      "Pharmacological PLP supplementation may therefore mitigate COVID-19 symptoms by alleviating both the immune suppression underlying viral spread and the pathological hypersecretion of inflammatory cytokines, as well as directly bolstering endothelial integrity and preventing hypercoagulability. In inflammatory disease, pharmacological doses of PLP decrease circulating TNFα, IL-6 and D-dimer, and animal studies demonstrate that supplemental PLP shortens the duration and severity of viral pneumonia."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_19",
+    "scenario": "",
+    "statement": "Poolkeh finds the optimal pooling strategy for a population-wide covid-19 testing",
+    "additional_sentences": [
+      "Our framework allows health agencies to maximize the throughput of COVID-19 tests among the world population by finding the best test pooling that fits the current SIR-D [1] status of the nation. Yes I have followed all appropriate research reporting guidelines and uploaded the relevant EQUATOR Network research reporting checklist(s) and other pertinent material as supplementary files, if applicable."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_20",
+    "scenario": "",
+    "statement": "Risk of covid-19 hospitalisation rises exponentially with age , inversely proportional to t-cell production",
+    "additional_sentences": [
+      "This mirrors the well studied exponential decline of both thymus volume and T-cell production, which halve every 16 years. The strikingly simple inverse relationship between COVID-19 risk and thymic T-cell output reported here begs a mechanistic understanding and suggests that T-cell based therapies may be a promising target. In addition, incidence of severe disease and mortality due to COVID-19 are both higher in men, consistent with the degree to which thymic involution (and the decrease in T-cell production with age) is more severe in men compared to women."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_21",
+    "scenario": "",
+    "statement": "No ace2 expression found in fat and cancer cells",
+    "additional_sentences": [
+      "ACE2 expression correlated with increased macrophage abundance in some tumors, while TMPRSS2 was strongly associated with epithelial cells. Results Matched normal tissues generally display higher ACE2 and TMPRSS2 expression compared with cancer, with normal and tumor from digestive organs expressing the highest levels. The expression of ACE2 and TMPRSS2 was significantly higher in normal tissues relative to tumors (figure 1C). By the search for network database and re-analysis of pubic data, we found the level of ACE2 expression in adipose tissue was higher than that in lung tissue, which indicated the adipose tissue might be vulnerable to SARS-CoV-2 as well; the levels of ACE2 expressed by adipocytes and adipose progenitor cells were similar between non-obese individuals and obese individuals, but obese individuals have more adiposes so as to increase the number of ACE2-expressing cells; the expression of ACE2 in tumor tissues posed by five different types of cancers increased significantly compared with that in adjacent tissues."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_22",
+    "scenario": "",
+    "statement": "Protein structure and sequence reanalysis of 2019-ncov genome refutes snakes as its intermediate host and the unique similarity between its spike protein insertions and hiv-1 .",
+    "additional_sentences": [
+      "Addnl., our findings suggest that 2019-nCoV has most similar genetic information with bat coronavirus and most similar codon usage bias with snake. In this Communication, we first analyzed two recent studies that concluded that snakes are the intermediate hosts of 2019-nCoV and that the 2019-nCoV spike protein insertions share a unique similarity to HIV-1."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_23",
+    "scenario": "",
+    "statement": "Eight percent of coronavirus tests donated by china to czechs are faulty",
+    "additional_sentences": [
+      "Up to 80 percent of the 150,000 portable, quick coronavirus test kits China delivered to the Czech Republic earlier this month were faulty, according to local Czech news site Expats.cz. (Internet image) TAIPEI (Taiwan News) -- A Czech news site on Monday (March 23) revealed that 80 percent of the much-touted traunch of Wuhan coronavirus (COVID-19) rapid test kits \"donated\" from China are faulty, forcing healthcare workers to rely on conventional laboratory tests. (Mussa Qawasma/Reuters) The majority of rapid test coronavirus test kits supplied by China to Spain and the Czech Republic are faulty, local news outlets reported. However, Czech news site iROZHLAS on Monday revealed that local healthcare workers have discovered that up to 80 percent of the Chinese kits give false results."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_24",
+    "scenario": "",
+    "statement": "Quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without",
+    "additional_sentences": [
+      "Cell-cell fusion, in contrast, was only moderately inhibited despite requiring much lower levels of S protein, which were below the detection limit of flow cytometry and Western blot."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_25",
+    "scenario": "",
+    "statement": "Global partnership to make available 120 million affordable , quality covid-19 rapid tests for low- and middle-income countries",
+    "additional_sentences": [
+      "These agreements are critical to fulfil the key objective of the ACT- Accelerator: to ensure all countries, regardless of income, have fair access to new tests and tools to fight COVID-19. Both companies' tests are faster and cheaper than laboratory-based tests, enabling countries to increase the pace of testing, tracing and treating people for COVID-19 at the point of care particularly in areas with under-resourced health systems. These two arrangements will make available to LMICs 120 million antigen rapid diagnostic tests (Ag RDTs) - priced at a maximum of US$5 per unit - over a period of six months."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_26",
+    "scenario": "",
+    "statement": "Major new lineages of sars-cov-2 emerge and spread in south asia during lockdown.",
+    "additional_sentences": [
+      "We also show that three lineages spread widely in South Africa and contributed to ~42% of all of the infections in the country. C.1 was the most geographically widespread lineage in South Africa, causing infections in multiple provinces and in all of the eleven districts in KwaZulu-Natal (KZN), the most sampled province."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_27",
+    "scenario": "",
+    "statement": "New zealandems covid-19",
+    "additional_sentences": [
+      "At the time of publication, New Zealand had recorded fewer than 1500 confirmed cases of COVID-19, and 20 deaths. New Zealand recorded its first day of no new cases of coronavirus disease 2019 (COVID-19) early this week, more than a month after its strict lockdown began. Michael Baker, professor at the University of Otago's department of public health in Wellington, who has been advising the New Zealand Government on its response, said implementing a full lockdowninvolving the closure of schools and non-essential workplaces, a ban on social gatherings, and severe travel restrictionsenabled the country to consider elimination."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_28",
+    "scenario": "",
+    "statement": "High temperature and high humidity allow the transmission of covid-19",
+    "additional_sentences": [
+      "If assuming a 30 degree and 25 percent > increase in temperature and relative humidity from winter to summer in the > northern hemisphere, we expect the R values to decline about 0.89 (0.69 by > temperature and 0.20 by humidity). We find a similar influence of the temperature > and relative humidity on effective reproductive number (R values) of > COVID-19 for both China and the U.S. before lockdown in both countries: one- > degree Celsius increase in temperature reduces R value by about 0.023 (0.026 > (95% CI [-0.0395,-0.0125]) in China and 0.020 (95% CI [-0.0311, -0.0096]) in > the U.S.), and one percent relative humidity rise reduces R value by 0.0078 > (0.0076 (95% CI [-0.0108,-0.0045]) in China and 0.0080 (95% CI > [-0.0150,-0.0010]) in the U.S.)."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_29",
+    "scenario": "",
+    "statement": "Ema recommends another covid-19 vaccine for authorisation in the eu.",
+    "additional_sentences": [
+      "The Task Force is helping EU Member States and the European Commission to take quick and coordinated regulatory action on the development, authorisation and safety monitoring of treatments and vaccines intended for the treatment and prevention of COVID-19. First COVID-19 vaccine authorised for use in the European Union News & events EMAs scientific opinion paves the way for the first marketing authorisation of a COVID-19 vaccine in the EU by the European Commission, with all the safeguards, controls and obligations this entails. Links EMA recommendation: XXXX Facts about COVID-19 vaccines on European Vaccination Information Portal: XXXX Announcement on market authorisation by the European Commission: Safe COVID-19 vaccines for Europeans"
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_30",
+    "scenario": "",
+    "statement": "Prophylactic intranasal administration of a tlr2 agonist increased upper respiratory tract viral shedding in a sars-cov-2 challenge ferret model",
+    "additional_sentences": [
+      "There was one ferret in Group 1 showing detectable, but below the quantifiable limit, viral RNA, and no other INNA-051 treated ferrets showing detectable viral RNA in lung tissue on day 3 and days 12-14 dpc This study provides evidence supporting a novel approach to prevent SARS-CoV-2 transmission, based on reduced viral shedding, following prophylactic i.n administration of INNA-051. We show that prophylactic intra-nasal administration of the TLR2/6 agonist INNA-051 in a SARS-CoV-2 ferret infection model effectively reduces levels of viral RNA in the nose and throat."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_31",
+    "scenario": "",
+    "statement": "Fewer coronavirus deaths seen in countries that mandate tuberculosis vaccine",
+    "additional_sentences": [
+      "If you're not sure how to activate it, please refer to this site: XXXX- javascript.com/ A preliminary study posted on medRxiv, a site for unpublished medical research, foudn a correlation between countries that require citizens to get the bacillus Calmette-Guerin (BCG) vaccine and those showing fewer number of confirmed cases and deaths from COVID-19. Other trials are taking place in Australia, Denmark, Germany, the U.K. and the U.S. Scientists are still working to better understand why the BCG vaccine may be effective against not just tuberculosis but other disease microbes. The preliminary study posted on medRxiv, a site for unpublished medical research, finds a correlation between countries that require citizens to get the bacillus Calmette-Guerin (BCG) vaccine and those showing fewer number of confirmed cases and deaths from COVID-19. Neteas decadelong work shows that BCG vaccine sensitizes the immune system in such a way that, whenever any pathogen that relies on the same attack strategy as the tuberculosis bacteria attacks, it is ready to respond in a better way than the immune system of those who havent received the vaccine."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_32",
+    "scenario": "",
+    "statement": "Experimental covid-19 vaccine protects upper and lower airways in nonhuman primates",
+    "additional_sentences": [
+      "Moreover, none of the eight macaques vaccinated with 100 µg of mRNA-1273 had detectable virus in their noses two days after virus exposure. This is the first time an experimental COVID-19 vaccine tested in nonhuman primates has been shown to produce such rapid viral control in the upper airway, the investigators note."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_33",
+    "scenario": "",
+    "statement": "Proteomics studiess immunosuppression in covid-19 patients with long disease course",
+    "additional_sentences": [
+      "Here, we studied the sera proteomic dynamics in 37 COVID-19 patients over nine weeks, quantifying 2700 proteins with high quality."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_34",
+    "scenario": "",
+    "statement": "Chadox1 ncov-19 vaccination caused sars-cov-2 pneumonia in rhesus macaques",
+    "additional_sentences": [
+      "We observed a significantly reduced viral load in bronchoalveolar lavage fluid and respiratory tract tissue of vaccinated animals challenged with SARS-CoV-2 compared with control animals, and no pneumonia was observed in vaccinated rhesus macaques. A single vaccination with ChAdOx1 nCoV-19 induced a humoral and cellular immune response in rhesus macaques."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_35",
+    "scenario": "",
+    "statement": "No effect of corticosteroids in preventing mortality in patients receiving tocilizumab to treat severe covid-19 illness",
+    "additional_sentences": [
+      "Mortality in tocilizumab-treated patients with COVID-19: a systematic review and meta-analysis. Conclusions: In patients with severe COVID-19 receiving TCZ due to systemic host-immune inflammatory response syndrome, the use of CS in addition to TCZ therapy, showed a beneficial effect in preventing in-hospital mortality."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_36",
+    "scenario": "",
+    "statement": "Suspicions grow that nanoparticles in pfizer 's covid-19 vaccine trigger rare allergic reactions.",
+    "additional_sentences": [
+      "Severe allergy-like reactions in at least eight people who received the COVID-19 vaccine produced by Pfizer and BioNTech over the past 2 weeks may be due to a compound in the packaging of the messenger RNA (mRNA) that forms the vaccines main ingredient, scientists say. Patients with severe allergies in the US are getting nervous about the possibility that they may not be able to get vaccinated, at least with those two vaccines, Togias wrote in an invitation to meeting participants. Some allergists and immunologists believe a small number of people previously exposed to PEG may have high levels of antibodies against PEG, putting them at risk of an anaphylactic reaction to the vaccine. NIAID is also setting up a study in collaboration with FDA to analyze the response to the vaccine in people who have high levels of anti-PEG antibodies or have experienced severe allergic responses to drugs or vaccines before."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_37",
+    "scenario": "",
+    "statement": "High ambient humidity impairs barrier function and innate resistance against influenza infection",
+    "additional_sentences": [
+      "(2019) Low ambient humidity impairs barrier function, innate resistance against influenza infection. Thus, our data suggest that controlling the relative humidity is important to prevent influenza infection and disease outcomes in the dry winter season."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_38",
+    "scenario": "",
+    "statement": "Adjuvant-free nanofiber vaccine induces in situ lung dendritic cell activation and th17 responses",
+    "additional_sentences": [
+      "These observations are congruent with the conclusion of independent priming by intranasal EαQ11 nanofibers of CD4+ T cells in the lung. Thus, in the absence of exogenous adjuvants, intranasally administered nanofiber vaccines preferentially elicit robust antigen-specific TH17 responses that accumulated in both the LN and lung. During primary immune responses elicited by pathogens such as Gram-negative bacteria, IL-17 at the lung mucosal surface is produced by natural killer (NK) cells, γδ T cells, and group 3 innate lymphoid cells (ILCs) [reviewed in ( 35)]."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_39",
+    "scenario": "",
+    "statement": "There is one, and another one strain of sars-cov-2",
+    "additional_sentences": [
+      "Link David Cotton 14 May 2020, 2:38 am So far we have only identified one strain of sars cov 2. There is only one strain of SARS-CoV-2. If studies show that ALL genotypes have the SAME phenotypic expression - then we prove that \"there is only one strain of SARS-CoV-2\"."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_40",
+    "scenario": "",
+    "statement": "Early approval of a covid-19 vaccine could stymie the hunt for eradication ones",
+    "additional_sentences": [
+      "The first vaccine to cross the finish line might be only marginally effective, yet it could become the enemy of the goodor even the greatcandidates in the wings by disrupting ongoing studies."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_41",
+    "scenario": "",
+    "statement": "Male sex identified by global covid-19 meta-analysis as a risk factor for diabetes and itu admission",
+    "additional_sentences": [
+      "4: Male sex is associated with a significantly increased risk of mortality within COVID-19 patients. Taken together these data highlight that, whilst there is no difference in the proportion of COVID-19 cases between sexes, men have a higher risk of ITU admission (OR 2.84) and death (OR 1.39)."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_42",
+    "scenario": "",
+    "statement": "Adverse events were not common in those receiving the drug.",
+    "additional_sentences": [
+      "Adverse events led to higher rates of early treatment discontinuation among patients who received nafcillin. Finally, we demonstrated that patients who received nafcillin were more likely to discontinue therapy due to adverse events than were patients who received oxacillin."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_43",
+    "scenario": "",
+    "statement": "Mva vector vaccines inhibit sars cov-2 replication in upper and lower respiratory tracts of transgenic mice and prevent lethal disease.",
+    "additional_sentences": [
+      "In a transgenic mouse model, one or two injections of recombinant MVAs that express modified forms of S inhibited CoV-2 replication in the upper and lower respiratory tracts and prevented severe disease. A recent paper, that appeared as a preprint on the bioRxiv server in January 2021, shows the effectiveness of a novel recombinant vaccinia virus that expresses modified SARS-CoV-2 spike antigen, in preventing the replication of the virus in the respiratory tract of transgenic mice, and to prevent lethal disease. The researchers found that serum from mice vaccinated with MVA that expressed wildtype S could be given intraperitoneally to transgenic hACE2-expressing mice, producing a high neutralizing titer. Weight loss and lethality following intranasal infection of transgenic hACE2 mice with CoV-2 was prevented by one or two immunizations with rMVAs or by passive transfer of serum from vaccinated mice."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_44",
+    "scenario": "",
+    "statement": "Afucosylated immunoglobulin g responses are a hallmark of respiratory virus infections and show an exacerbated phenotype in covid-19",
+    "additional_sentences": [
+      "Here, we report that afucosylated IgG which are of minor abundance in humans (6% of total IgG) are specifically formed against surface epitopes of enveloped viruses after natural infections or immunization with attenuated viruses, while protein subunit immunization does not elicit this low fucose response. In the case of COVID-19, the critically ill show aggravated afucosylated-IgG responses against the viral spike protein. Our findings indicate antibody glycosylation as a potential factor in inflammation and protection in enveloped virus infections including COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_45",
+    "scenario": "",
+    "statement": "Shared sars-cov-2 diversity reduces localised transmission of minority variants",
+    "additional_sentences": [
+      "We show that SARS-CoV-2 infections are characterised by extensive within-host diversity, which is frequently shared among infected individuals with patterns consistent with geographical structure. Rapid sequencing and publication of consensus genomes have enabled phylogenetic analysis of the virus, demonstrating SARS-CoV-2 evolves relatively slowly1, but with multiple sites in the genome that appear inconsistent with the overall consensus phylogeny2. We conclude that SARS-CoV-2 diversity is transmissible, and propose that geographic patterns are generated by co- circulation of distinct viral populations."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_46",
+    "scenario": "",
+    "statement": "People are being encouraged to put up christmas lights to spread cheer while they 're social distancing.",
+    "additional_sentences": [
+      "People around the country are putting up their Christmas lights and encouraging others to do the same."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_47",
+    "scenario": "",
+    "statement": "Sars-cov-2 simulations go exascale to capture spike opening and reveal cryptic pockets across the proteome",
+    "additional_sentences": [
+      "We also observe dramatic conformational changes across the proteome, which reveal over 50 cryptic pockets that expand targeting options for the design of antivirals. To address this challenge, over a million citizen scientists banded together through the Folding@home distributed computing project to create the first exascale computer and simulate an unprecedented 0.1 seconds of the viral proteome."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_48",
+    "scenario": "",
+    "statement": "Researchers working on decoy structures to fool covid-19",
+    "additional_sentences": [
+      "Elizabeth says: April 11, 2020 at 9:50 am Acting as a decoy, \"human recombinant soluble angiotensin-converting enzyme 2 (hrsACE2) is soon to be tested in clinical trials by the European biotech company Apeiron Biologics, is useful as an antiviral therapy for COVID-19, says Dr. Art Slutsky, a scientist at the Keenan Research Centre for Biomedical Science of St. Michaels Hospital and professor at the University of Toronto who is a collaborator on the study. 6 Summary: Researchers are working to create a decoy molecule that can trick coronavirus by attracting it before it can attach to lung cells, thus lowering the infection risk of COVID-19. Source: Victoria University of Wellington A decoy molecule that fools coronavirus by attracting it before it can attach to lung cells may provide a way forward in the fight against COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_49",
+    "scenario": "",
+    "statement": "In a phylogenetic network analysis of five complete human severe acute respiratory syndrome coronavirus 2 genomes, we find three central variants distinguished by amino acid changes, which we have named a, b, and c...",
+    "additional_sentences": [
+      "To understand the evolution of this virus within humans, and to assist in tracing infection pathways and designing preventive strategies, we here present a phylogenetic network of 160 largely complete SARS-Cov-2 genomes (Fig."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_50",
+    "scenario": "",
+    "statement": "Lipid droplets inhibit sars-cov-2 replication and inflammatory response",
+    "additional_sentences": [
+      "It was hypothesized that the virus induces these changes to promote viral replication and that lipid droplets play an important in viral replication. Lipid droplets (LD) are organelles with major functions in lipid metabolism and energy homeostasis, and have multiple roles in infections and inflammation. Associations of Covid ROs with Lipid Droplets could also be examined in combinations with other vital-stains (e.g."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_51",
+    "scenario": "",
+    "statement": "Iga 1 blocks sars-cov-2 spike-ace2 interaction providing mucosal immunity",
+    "additional_sentences": [
+      "SARS-CoV-2 specific IgA antibodies, such as MAb362, may provide effective immunity against SARS- CoV-2 by inducing mucosal immunity within the respiratory system, a potentially critical feature of an effective vaccine."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_52",
+    "scenario": "",
+    "statement": "Large-scale single-cell analysis reveals critical immune characteristics of covid-19 patients",
+    "additional_sentences": [
+      "HIGHLIGHTS Large-scale scRNA-seq analysis depicts the immune landscape of COVID-19 Lymphopenia and active T and B cell responses coexist and are shaped by age and sex SARS-CoV-2 infects diverse epithelial and immune cells, inducing distinct responses Cytokine storms with systemic S100A8/A9 are associated with COVID-19 severity"
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_53",
+    "scenario": "",
+    "statement": "Nyc map shows patients not positive for coronavirus",
+    "additional_sentences": [
+      "Data scientist Michael Donnelly, whos been crunching the citys coronavirus numbers since the start of the outbreak, noted the new map tracks with earlier MTA turnstile data. Wealthier parts of the city, including much of Manhattan, waterfront sections of Queens and brownstone Brooklyn, have the fewest number of coronavirus cases, according to the map released by the city Department of Health."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_54",
+    "scenario": "",
+    "statement": "Us covid-19 deaths poorly predicted by ihme model",
+    "additional_sentences": [
+      "Seventy percent of US states had an actual death rate outside the 95 percent prediction interval for that state, casting doubt on whether the model is suitable to inform COVID-19 resource allocation. Credit: Pixabay An international group of renowned statisticians from the University of Sydney, Northwestern University and the University of Texas have collaborated to fully investigate the predictive performance of the COVID-19 model developed by Institute for Health Metrics and Evaluation (IHME)  which provides forecasts for ventilator use and hospital beds in the United States. I am concerned that if the UW-IHME model has had difficulty in predicting the next day, how will the predictions fair over the long term, said Professor Tanner. Published on pre-publication server arXiv, the researchers found that the IHME model substantially underestimates the uncertainty associated with COVID-19 deaths."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_55",
+    "scenario": "",
+    "statement": "Coronavirus'map'identifies key virus entry points into the file",
+    "additional_sentences": [
+      "Thus, it was crucial to investigate how the virus could enter heart cells, by mapping the location of the SARS-CoV-2 receptor in the heart, and the proteases that enable the virus to gain entry to cells. This makes these cells the most likely initial infection route for the virus.\" The SARS-CoV-2 coronavirus requires two key proteins, called ACE2 and TMPRSS2, to enter human cells."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_56",
+    "scenario": "",
+    "statement": "Humanized covid-19 decoy antibody effectively blocks viral entry and prevents aces-cov-2 infection",
+    "additional_sentences": [
+      "Proposed model for the role of the decoy antibody ACE2Fc in SARSCoV2 entry and infection The decoy antibody (ACE2Fc) not only reduces SARSCoV2 infection but also decreases TNFα secretion and ADAM17 phosphorylation mediated by angiotensin II."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_57",
+    "scenario": "",
+    "statement": "Russia claims it produces strategies to treat covid-19.",
+    "additional_sentences": [
+      "Thus, Avifavir has become the first Favipiravir-based drug in the world approved for the treatment of Covid-19,\" they said in the statement. Russia's Ministry of Health on Saturday temporarily approved the use of the drug as a coronavirus treatment. \"Avifavir is Russia's first Covid-19 drug and has shown high efficacy in treating patients with coronavirus during clinical trials. VIDEO3:1803:18 Russia to start using Avifavir as a Covid-19 treatment from June Squawk Box Europe Russia has approved an anti-influenza drug, Aviifavir, to treat Covid-19 and will start delivering it to hospitals this month, according to Russia's sovereign wealth fund."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_58",
+    "scenario": "",
+    "statement": "1 million pc owners combine their gpu power to fight covid-19",
+    "additional_sentences": [
+      "Almost two decades after it first launched, the uniquely decentralized structure of Folding@home is bringing together more people and computing power than ever to help understand, and hopefully fight, the COVID-19 threat. Users around the world have donated processing power of over one million personal computers to help Folding@Homea distributed computing project for simulating protein dynamicsto search for new therapies for the coronavirus."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_59",
+    "scenario": "",
+    "statement": "Hydroxychloroquine trial continues at duke",
+    "additional_sentences": [
+      "The dosing regimen for hydroxychloroquine was 800 mg (4 tablets) once, then 600 mg (3 tablets) 6 to 8 hours later, then 600 mg (3 tablets) daily for 4 more days for a total course of 5 days (19 tablets total)."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_60",
+    "scenario": "",
+    "statement": "Black , hispanic communities struggle in covid-19 vaccine rollout across the u.s .",
+    "additional_sentences": [
+      "Black and Latino people also report higher levels of vaccine hesitancy and distrust compared to white Americans, according to a recent survey by the COVID Collaborative, a coalition of national experts on health, education and the economy. Fueled by a dark history of medical experimentation and unequal access to care, people in Black and Latino communities struggling with high Covid-19 rates are among those least likely to get vaccinated, health advocates say. The damage inflicted by the Tuskegee Study and ongoing health care disparities, including lack of access to affordable medical care and to expensive pharmaceutical drugs, continues today as Blacks and Latinos remain leery of potential vaccines, advocates say."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_61",
+    "scenario": "",
+    "statement": "Designer antibodies could battle covid-19 as vaccines arrive",
+    "additional_sentences": [
+      "Antibodies have the potential to be an important bridge until the vaccine is available, says Ajay Nirula, a vice president at Eli Lilly, one of several large companies investing in them. While the world is transfixed by the high-stakes race to develop a COVID-19 vaccine, an equally crucial competition is heating up to produce targeted antibodies that could provide an instant immunity boost against the virus. Kyratsous says even if monoclonal antibodies dont beat vaccines to the finish line, they still might have a role to play against COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_62",
+    "scenario": "",
+    "statement": "White house does now have 'high confidence'in china's coronavirus information, official says",
+    "additional_sentences": [
+      "Reuters reported that National Economic Council Director Larry Kudlow also said on Thursday that there does not appear to be good transparency by China regarding the outbreak. VIDEO0:5600:56 Official: US doesn't have high confidence in China's virus information Squawk Alley There has been skepticism among researchers that the official numbers reflect how contagious the virus truly is. There has been skepticism among researchers that the official numbers reflect how contagious the virus truly is. The official also noted that China \"continues to rebuff American offers of assistance.\""
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_63",
+    "scenario": "",
+    "statement": "The aircraft brought 15,000 protective masks and 25,000 coveralls for the federal emergency management agency.",
+    "additional_sentences": [
+      "Airmen assigned to the 89th Airlift Wing and Pakistani aircrew offloaded the donated protective masks and coveralls from the aircraft. Both leaders expressed their gratitude for one another during the unloading of the 100,000 protective masks and 25,000 coveralls Pakistan donated for the Federal Emergency Management Agency in response to COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_64",
+    "scenario": "",
+    "statement": "Gilead data suggests coronavirus patients are unable to treatment",
+    "additional_sentences": [
+      "Remdesivir was one of the first medicines identified as having the potential to impact SARS-CoV-2, the novel coronavirus that causes Covid-19, in lab tests."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_65",
+    "scenario": "",
+    "statement": "The first u.s. company has announced an upcoming home covid-19 test",
+    "additional_sentences": [
+      "Everlywell says it is ready to ship 30,000 COVID-19 tests, and plans to expand the number of labs processing the samples. After initially limiting testing to one provided by the Centers for Disease Control and conducted at state and local public health labs, the Food and Drug Administration allowed certified labs, including commercial lab testing companies, to develop and distribute COVID-19 tests on Feb. 29. Though other private companies have been involved with creating tests for COVID-19, this is the first company to offer its test directly to consumers. People can order the Everlywell COVID-19 test on the company's website, after first answering questions about their basic health, symptoms and risk factors for the coronavirus disease."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_66",
+    "scenario": "",
+    "statement": "Danish vaccine against coronavirus passes not in mice",
+    "additional_sentences": [
+      "The amount and quality of these vaccine- induced antibodies have been tested directly on SARS-CoV-2 virus in two independently laboratories headed by Professor Søren Riis Paludan at Aarhus University and Professor Marjolein Kikkert, Leiden University Medical Center, which are part of the consortium Prevent-nCov. The vaccine has been tested in mice and shows promising results. We have tested the vaccine in mice and achieved positive immune responses. The researchers, supported by the Carlsberg Foundation, among others, have now tested the vaccine on mice with promising results."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_67",
+    "scenario": "",
+    "statement": "Indiana bans all non-essential gatherings over 15 people",
+    "additional_sentences": [
+      "Eric Holcomb has announced additional steps the state will take to reduce the spread of novel coronavirus, or COVID-19 in Indiana, including limiting non-essential gatherings to no more than 250 people. Starting immediately - all non-essential gatherings are limited to fewer than 250 people. The state of Indiana has banned non-essential gatherings of more than 250 people, Gov. Non-essential gatherings must be limited to no more than 250 people."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_68",
+    "scenario": "",
+    "statement": "Covid children at highest level since april as 100,000 americans are hospitalized",
+    "additional_sentences": [
+      "An updated summary of todays key events: More than 100,000 Americans are now hospitalized with Covid-19, the highest number yet during the pandemic, and nearly double the number during earlier waves of the pandemic in April and July. This is the highest number yet recorded, and nearly twice as many people as were hospitalized at the peak of earlier coronavirus waves in April and July."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_69",
+    "scenario": "",
+    "statement": "Immunosuppression is associated with a lower risk of moderate to severe acute respiratory distress syndrome in covid-19 .",
+    "additional_sentences": [
+      "CONCLUSIONS : In our cohort of COVID-19 patients, immunosuppression was associated with a lower risk of moderate-severe ARDS."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_70",
+    "scenario": "",
+    "statement": "China's changing coronavirus case count is not available in an outbreak, health official says",
+    "additional_sentences": [
+      "Its not unusual to count things in different ways as the epidemic evolves, said Sylvie Briand, WHO director of the infectious hazards management department. Confusion over how China is counting cases of infections is making it harder to know how coronavirus is spreading, even as China is officially reporting that the numbers of new cases reported in recent days have fallen sharply. \"Its not unusual to count things in different ways as the epidemic evolves, said Sylvie Briand, WHO director of the infectious hazards management department.\" Asked by reporters about the potential impact of the coronavirus on the economy and whether he anticipates it being similar to the effect of SARS, Kudlow said, I understand the risks, and I understand these things could change quickly, but right now what we know is theres barely any impact here at home. \"The human toll in my opinion is more important than the statistics [Chinas] getting hurt very badly, he added. \""
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_71",
+    "scenario": "",
+    "statement": "T cell anergy in covid-19 reflects virus persistence and persistence outcomes",
+    "additional_sentences": [
+      "Based on our data we were able to develop a score to predict fatal outcomes and to identify patients that may benefit from strategies to overcome T cell anergy. We applied novel approaches to analyze T cell reactivity and showed that T anergy is already present in non-ventilated COVID-19 patients, very pronounced in ventilated patients, strongly associated with virus persistence and reversible with clinical recovery. Downstream markers of T cell anergy were also found in fresh blood samples of critically ill patients with severe T cell anergy."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_72",
+    "scenario": "",
+    "statement": "Functional fear predicts public economic compliance in the covid-19 pandemic",
+    "additional_sentences": [
+      "The effectiveness of moral messages on public health behavioral intentions during the COVID-19 pandemic. In the current context, this appears to be the case with negative emotions being protective (i.e., encouraging of public health-promoting behaviors) during the COVID-19 pandemic. Changes in risk perception and protective behavior during the first week of the COVID-19 pandemic in the United States. That is, for most individuals, the anxious responses being assessed by the FCV-19 may represent a normal and adaptive response to a real and present danger that one cannot fight or flee from, within the environment (i.e., the COVID-19 pandemic)."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_73",
+    "scenario": "",
+    "statement": "The wuhan coronavirus has integrated in prevotella, which possibly reduces the observed extreme virulence - as sequencing data from 2 different studies in china and hong-kong shows unequivocally",
+    "additional_sentences": [
+      "Chakraborty S. The 2019 Wuhan outbreak could be caused by the bacteria Prevotella, which is aided by the coronavirusPrevotella is present (sometimes in huge amounts) in patients from two studies in China and one in Hong Kong."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_74",
+    "scenario": "",
+    "statement": "Past covid-19 infection provides some immunity but people may still carry and transmit virus.",
+    "additional_sentences": [
+      "The PHE also warned that although those with antibodies have some protection from becoming ill with COVID-19 themselves, early evidence from the next stage of the study suggests that some of these individuals carry high levels of virus and could continue to transmit the virus to others. Published 14 January 2021 From: Public Health England People infected with COVID-19 in the past are likely to be protected against reinfection for several months, a Public Health England (PHE) study has found, although experts cautioned those with immunity may still be able carry the virus in their nose and throat and therefore have a risk of transmitting to others. PHE also warned that although those with antibodies have some protection from becoming ill with COVID-19 themselves, early evidence from the next stage of the study suggests that some of these individuals carry high levels of virus and could continue to transmit the virus to others. But a small number of people with antibodies may still be able to carry and transmit COVID-19 according to the study. iStock London, January 14 An official UK study released on Thursday concludes that a past COVID-19 infection provides some immunity for at least five months, but people may still carry and transmit coronavirus."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_75",
+    "scenario": "",
+    "statement": "Rlf-3 trial shows rapid recovery in covid-19 patients",
+    "additional_sentences": [
+      "Share Via Read Full Story Doctors at a hospital here have used a new drug called RLF-100, also known as aviptadil, that has led to rapid recovery from respiratory failure in critically ill COVID-19 patients. RLF-100 (aviptadil) shows rapid recovery from respiratory failure in critically ill Covid-19 patients. NeuroRx, Inc. and Relief Therapeutics Holdings AG (SIX:RLF, OTC:RLFTF) Relief today announced that RLF-100 (aviptadil) showed rapid recovery from respiratory failure in the most critically ill patients with COVID-19. NeuroRx and Relief Therapeutics have found that RLF-100 (aviptadil) led to rapid recovery from respiratory failure in critically ill patients with Covid-19. Patients with Critical COVID-19 were seen to have a rapid clearing of classic pneumonitis findings on x-ray, accompanied by an improvement in blood oxygen and a 50% or greater average decrease in laboratory markers associated with COVID-19 inflammation.2 clinicaltrials.gov NCT04311697."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_76",
+    "scenario": "",
+    "statement": "Nurses and other union workers authorize s. 7 strike against east bay hospitals",
+    "additional_sentences": [
+      "Photo: Paul Chinn / The Chronicle Employees in the Alameda Health System -- which largely serves minority communities -- plan to begin a five-day strike on Oct. 7, the California Nurses Association announced Saturday."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_77",
+    "scenario": "",
+    "statement": "Clinical evidence does not support corticosteroid treatment for 2019-ncov lung injury",
+    "additional_sentences": [
+      "No clinical data exist to indicate that net benefit is derived from corticosteroids in the treatment of respiratory infection due to RSV, influenza, SARS-CoV, or MERS-CoV. We conclude that corticosteroid treatment should not be used for the treatment of 2019-nCoV-induced lung injury or shock outside of a clinical trial. Corticosteroids have been investigated for respiratory syncytial virus (RSV) in clinical trials in children, with no conclusive evidence of benefit and are therefore not recommended."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_78",
+    "scenario": "",
+    "statement": "National health regulatory agency approves trial of oxford covid-19 vaccine",
+    "additional_sentences": [
+      "We are delighted to be working with the talented team of investigators in Brazil on the COVID19 vaccine trial, as researchers and scientists around the world collaborate on clinical development work with unprecedented urgency to combat the global threat to human health that is coronavirus. Says Professor Andrew Pollard, Chief investigator of the Oxford Vaccine Trial at Oxford University. Brazil is a priority for the study because of the ascendant curve of the COVID-19. On 2 June, the Brazilian Health Regulatory Agency (ANVISA) approved the inclusion of Brazil in the clinical trials conducted by Oxford University and supported by AstraZeneca, considering 2,000 volunteers to be tested in the country."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_79",
+    "scenario": "",
+    "statement": "Commonly used steroid higher risk of death in sickest coronavirus patients, preliminary study results suggest",
+    "additional_sentences": [
+      "If the finding is borne out, the drug, a steroid called dexamethasone, would be the first treatment shown to reduce mortality in severely ill patients. This story was first published on CNN.com,\"Steroid reduces risk of dying in sickest coronavirus patients, preliminary study results suggest\"  Your coronavirus questions, answered The two lead investigators of the Recovery Trial, a large UK-based trial investigating potential Covid-19 treatments, announced to reporters in a virtual press conference on Tuesday that a low-dose regimen of dexamethasone for 10 days was found to reduce the risk of death by a third among hospitalized patients requiring ventilation in the trial."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_80",
+    "scenario": "",
+    "statement": "Coronavirus cannot cause cardiovascular damage, and if it follows sars example it may lead to permanent cardiovascular damage",
+    "additional_sentences": [
+      "Like SARS-CoV-2, some other viruses, such as Epstein-Barr, can damage heart tissue, for example. For patients with cardiac insufficiency who have underlying heart disease, SARS-CoV-2 infection might act as a precipitating factor to worsen the condition and lead to death. And while SARS-CoV-2 may lead to overt cardiac symptoms such as chest pain or shortness of breath resulting in heart attacks and blood clots, there is also the possibility that the virus may cause significant heart damage and inflammationbut without producing any immediate or more noticeable cardiac symptoms."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_81",
+    "scenario": "",
+    "statement": "In equation, github is a free speech zone for covid-19 information",
+    "additional_sentences": [
+      "All this has made GitHub one of the few sanctuaries from censors and a platform for online resistance. (Score:1) by bustinbrains ( 6800166 ) writes: \"Chinese authorities cannot censor individual projects, because GitHub uses the HTTPS protocol, which encrypts all traffic.\" But GitHub, known to some Chinese internet users as the \"last land of free speech in China,\" remains accessible. But GitHub, known to some Chinese internet users as the last land of free speech in China, remains accessible."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_82",
+    "scenario": "",
+    "statement": "Cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; majority of patients have demonstrated remarkable recoveries",
+    "additional_sentences": [
+      "Bruce Patterson, M.D., Chief Executive Officer and founder of IncellDx, a diagnostics company and an advisor to CytoDyn, expanded on these findings by stating, We are excited that patients are responding extremely well to leronlimab as expected from the novel mechanism of COVID-19 pathogenesis we discovered and will be reporting in the coming days. Nader Pourhassan, Ph.D., President and Chief Executive Officer of CytoDyn said, We believe these results, although anecdotal, are very impressive and the number of patients treated under eIND is rapidly increasing. All patient blood samples were evaluated and important powerful results from the effect of leronlimab were demonstrated in almost all of these patients."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_83",
+    "scenario": "",
+    "statement": "Functional myeloid-derived suppressor cells expand in blood but infect airways of covid-19 patients and predict disease severity",
+    "additional_sentences": [
+      "In conclusion, M-MDSCs expand in blood of COVID-19 patients, suppress T cells and strongly associate with disease severity, suggesting a role for M-MDSCs in the dysregulated COVID-19 immune response. M-MDSCs isolated from COVID-19 patients suppressed T cell proliferation and IFNγ production partly via an arginase-1 (Arg-1) dependent mechanism."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_84",
+    "scenario": "",
+    "statement": "Confirmed cases a pointless metric , says steve goodman , a professor of epidemiology at stanford university",
+    "additional_sentences": [
+      "> > \"The numbers are almost meaningless,\" says Steve Goodman, a professor of > epidemiology at Stanford University. The numbers are almost meaningless, says Steve Goodman, a professor of epidemiology at Stanford University. Though death rate figures of around 1% have been tossed around, Goodman says hes skeptical that anyone knows the death rate of this disease since we dont know the true rates of infection."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_85",
+    "scenario": "",
+    "statement": "Redesartan could ameliorate the covid-19 cytokine storm",
+    "additional_sentences": [
+      "Results: Hundreds of genes upregulated in SARS-CoV-2/COVID-19 transcriptomes were similarly upregulated by glutamate and normalized by Candesartan."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_86",
+    "scenario": "",
+    "statement": "India has first covid vaccine approved from dcgi , human trials to begin in july .",
+    "additional_sentences": [
+      "Indias first COVID-19 vaccine COVAXIN gets DCGI approval for clinical trials The clinical trials of the experimental COVID-19 vaccine in humans are scheduled to begin in July 2020, Bharat Biotech said in a note. The company claims it is \"India's first vaccine candidate for COVID-19, developed in collaboration with the Indian Council of Medical Research (ICMR) - National Institute of Virology (NIV)\". According to the vaccine maker, human clinical trials of the experimental COVID-19 are scheduled to start across the country in July 2020. > COVAXIN, India's 1st indigenous COVID-19 vaccine, developed by Bharat > Biotech successfully enters human trials."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_87",
+    "scenario": "",
+    "statement": "Data set to clamp down permanently on wildlife trade in wake of coronavirus",
+    "additional_sentences": [
+      "Last month, the national government temporarily suspended the buying and selling of wild-animal products, which are commonly used for food, fur and in traditional medicines in China."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_88",
+    "scenario": "",
+    "statement": "Cd177 , a specific marker of neutrophil activation , is a hallmark of covid-19 severity and death.",
+    "additional_sentences": [
+      "CD177, a neutrophil activation marker, characterized critically ill patients and marked disease progression and death. This signature included CD177, a specific neutrophil marker of activation, adhesion to the endothelium, and transmigration. The association of neutrophil activation signature with COVID-19 severity has also been described recently with CD177 gene being one of the most differentially expressed gene in advanced disease 53. CD177, a specific marker of neutrophil activation, is a hallmark of COVID-19 severity and"
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_89",
+    "scenario": "",
+    "statement": "Epidemiological analysis of an outbreak in hong kong revealed that blood group o was associated with a increased risk of sars-cov-2 infection.",
+    "additional_sentences": [
+      "The findings revealed that the person having O blood type were less susceptible towards SARS-CoV infection in comparison with those having other blood types. The ABO gene stands out among the genes involved since O blood group individuals were shown to have very low odds of infection compared to non-O individuals in a hospital outbreak that occurred in March 2003 in Hong Kong (Cheng et al. Epidemiological analysis of a hospital outbreak in Hong Kong revealed that blood group O was associated with a low risk of infection. Yet, it is precisely what was observed in the case of a hospital outbreak of SARS in Hong Kong, where O blood group individuals appeared at a much lower risk of being infected by SARS-CoV than subjects of other blood types (Cheng et al."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_90",
+    "scenario": "",
+    "statement": "A third of coronavirus cases cannot be silent carriers, classified chinese data suggests",
+    "additional_sentences": [
+      "The number of \"silent carriers\" -- people who are infected by the new coronavirus but show delayed or no symptoms -- could be as high as one-third of those who test positive, according to classified Chinese government data seen by the South China Morning Post."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_91",
+    "scenario": "",
+    "statement": "Human soluble ace2 improves the effect of remdesivir in sars-cov-2 infection",
+    "additional_sentences": [
+      "A, B (A) Remdesivir and (B) hrsACE2 inhibition of SARSCoV2 infections of Vero E6 cells. A Treatment of SARSCoV2 (106 PFU) infected VeroE6 cells with human recombinant soluble ACE 2 (hrsACE2) (200 µg/ml) and remdesivir (Remd."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_92",
+    "scenario": "",
+    "statement": "Four dogs tested positive of sars-cov-2.",
+    "additional_sentences": [
+      "Oral and nasal swabs tested positive for SARS- CoV-2 RNA on the first two occasions (Table 1). The evidence suggests that these are instances of human-to-animal transmission of SARS-CoV-2. However, only two dogs and one cat have tested positive for SARS-CoV-2 infection. Infection of dogs with SARS- CoV-2."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_93",
+    "scenario": "",
+    "statement": "First clinical use of lenzilumab to neutralize gm-csf in patients without severe and critical covid-19 pneumonia",
+    "additional_sentences": [
+      "Methods Hospitalized patients with COVID-19 pneumonia and risk factors for poor outcomes were treated with lenzilumab 600 mg intravenously for three doses through an emergency single-use IND application. Conclusions In high-risk COVID-19 patients with severe and critical pneumonia, GM-CSF neutralization with lenzilumab was safe and associated with improved clinical outcomes, oxygen requirement, and cytokine storm. With this rationale, we used lenzilumab, an anti-human GM-CSF monoclonal antibody, to treat patients with severe and critical COVID-19 pneumonia. Lenzilumab was supplied by Humanigen, Inc. for the compassionate use treatment of COVID-19 subjects by investigators at the Mayo Clinics."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_94",
+    "scenario": "",
+    "statement": "A bifidobacterial protein that can reduce inflammation in covid-19 found by a rudn geneticist",
+    "additional_sentences": [
+      "The fact that bifidobacterial surface proteins were able to recognize specific classes of cytokines supported the team's theory: these bacteria are also capable of regulating our immune response. A fragment of this protein can be used as an anti-inflammatory medication when treating coronavirus and other diseases."
+    ],
+    "labels": [
+      "support"
+    ]
+  },
+  {
+    "id": "covid_95",
+    "scenario": "",
+    "statement": "Fda grants emergency authorization to moderna's covid-19 years.",
+    "additional_sentences": [
+      "ModernaTX, Inc. has submitted a pharmacovigilance plan to the FDA to monitor the safety of Moderna COVID-19 Vaccine. FDA Takes Additional Action in Fight Against COVID-19 By Issuing Emergency Use Authorization for Second COVID-19 Vaccine 1. The emergency use authorization allows the Moderna COVID-19 Vaccine to be distributed in the U.S. for use in individuals 18 years of age and older."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_96",
+    "scenario": "",
+    "statement": "Ema endorses instead of dexamethasone in covid-19 patients on oxygen or mechanical ventilation",
+    "additional_sentences": [
+      "Dexamethasone was first considered a potential treatment for COVID-19 because of its ability to reduce inflammation, which plays an important role in the disease process in some patients who have been admitted to hospital with COVID-19. In patients receiving oxygen without mechanical ventilation, the figures were 23% with dexamethasone and 26% with usual care, with a relative reduction of about 20%. Dexamethasone can be taken by mouth or given as an injection or infusion (drip) into a vein. Based on the review of available data, EMA is endorsing the use of dexamethasone in adults and adolescents (from 12 years of age and weighing at least 40 kg) who require supplemental oxygen therapy. The CHMPs scientific opinion can be taken into account by EU member states and EMA when evaluating dexamethasone medicines for the treatment of COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_97",
+    "scenario": "",
+    "statement": "Cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries",
+    "additional_sentences": [
+      "Bruce Patterson, M.D., Chief Executive Officer and founder of IncellDx, a diagnostics company and an advisor to CytoDyn, expanded on these findings by stating, We are excited that patients are responding extremely well to leronlimab as expected from the novel mechanism of COVID-19 pathogenesis we discovered and will be reporting in the coming days. Nader Pourhassan, Ph.D., President and Chief Executive Officer of CytoDyn said, We believe these results, although anecdotal, are very impressive and the number of patients treated under eIND is rapidly increasing. All patient blood samples were evaluated and important powerful results from the effect of leronlimab were demonstrated in almost all of these patients."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_98",
+    "scenario": "",
+    "statement": "Early intervention is the risk to success in covid-19 control",
+    "additional_sentences": [
+      "The timing of interventions is crucial to their success."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_99",
+    "scenario": "",
+    "statement": "Patients working on decoy molecule to fool covid-19",
+    "additional_sentences": [
+      "Elizabeth says: April 11, 2020 at 9:50 am Acting as a decoy, \"human recombinant soluble angiotensin-converting enzyme 2 (hrsACE2) is soon to be tested in clinical trials by the European biotech company Apeiron Biologics, is useful as an antiviral therapy for COVID-19, says Dr. Art Slutsky, a scientist at the Keenan Research Centre for Biomedical Science of St. Michaels Hospital and professor at the University of Toronto who is a collaborator on the study. 6 Summary: Researchers are working to create a decoy molecule that can trick coronavirus by attracting it before it can attach to lung cells, thus lowering the infection risk of COVID-19. Source: Victoria University of Wellington A decoy molecule that fools coronavirus by attracting it before it can attach to lung cells may provide a way forward in the fight against COVID-19."
+    ],
+    "labels": [
+      "unsupport"
+    ]
+  },
+  {
+    "id": "covid_100",
+    "scenario": "",
+    "statement": "Dreamlab app helps fight coronavirus by having phones run calculations while we sleep .",
+    "additional_sentences": [
+      "Working with Vodafone Foundation, the 'Corona-AI' project will use the free DreamLab app, which crunches calculations using a smartphone's computing power while its user sleeps. DreamLab harnesses this processing power, of yours and thousands of other mobile phones, to examine such health data to look specifically at how existing drugs can be repurposed to help in the fight against cancer. When you plug your phone in and power DreamLab, it downloads tiny parts of a huge research project from the cloud to calculate and sends the results back to the team at Imperial College London. Vodafone and Imperial College launch DreamLab 08 Apr 2020Vodafone Foundation facebooklinkedintwitter Vodafone Foundation and Imperial College London scientists deploy DreamLab app to speed up coronavirus research DreamLab uses the processing power of smartphones to help analyse complex data while their owners sleep Data will help Imperial College London scientists identify existing drugs and food-based molecules with anti-viral properties, ultimately enabling tailored treatments for patients with coronavirus Smartphone users are being encouraged to harness the collective processing power of their mobile phones to help speed up research into treatments for the novel coronavirus (COVID-19) using the free DreamLab app, as part of a partnership between Vodafone Foundation and scientists at Imperial College London."
+    ],
+    "labels": [
+      "support"
+    ]
+  }
+]

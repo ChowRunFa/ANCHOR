@@ -1,0 +1,10 @@
+torch==2.4.0
+pandas==2.2.3
+scikit-learn==1.5.2
+openai==1.51.0
+vllm==0.6.3
+umap-learn==0.5.3
+hdbscan==0.8.33
+sentence-transformers==4.1.0
+numpy>=1.21.0
+pgmpy==0.1.19
