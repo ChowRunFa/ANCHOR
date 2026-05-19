@@ -371,6 +371,7 @@ def build_causal_bn(args,factors,p_true,factor_statement_mapping,statement1,stat
     for latent in latents:
         ln = latent["name"]
         for f in latent["factors"]:
+            if ln != f:  # Avoid self-loops
                 edges.append([ln, f])  # latent -> factor
         if ln != "Statement":
                 edges.append([ln, "Statement"])  # latent -> Statement
@@ -706,9 +707,11 @@ if __name__ == '__main__':
     print('output file------------>: ', out_path)
     # Resume from checkpoint: if output already exists, read it and start from the next record
 
-    para_path = 'ablation/results/raw/init_cluster/common2sense_qwen2.5-72b_qwen2.5-72b_bn_compare_add_both_cot_v1_llm_llm_init_cluster.json'
-    print('input para file------------>: ', para_path)
-    df_para = json.load(open(para_path, 'r', encoding='utf-8'))
+    df_para = None
+    if args.ablation == 'true':
+        para_path = 'ablation/results/raw/init_cluster/common2sense_qwen2.5-72b_qwen2.5-72b_bn_compare_add_both_cot_v1_llm_llm_init_cluster.json'
+        print('input para file------------>: ', para_path)
+        df_para = json.load(open(para_path, 'r', encoding='utf-8'))
 
 
     if os.path.exists(out_path):

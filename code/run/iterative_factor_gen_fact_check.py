@@ -590,6 +590,8 @@ def parse_args():
 
 if __name__ == '__main__':
     args = parse_args()
+    # Override global config.dataset_name with the command-line argument
+    config.dataset_name = args.dataset_name
     infile = os.path.join(args.dataset_file_dic, args.dataset_name + '.json')
     print('input file--------->: {}'.format(infile))
     with open(infile, 'r', encoding='utf-8') as f:
@@ -598,6 +600,7 @@ if __name__ == '__main__':
     suffix = ''
     os.makedirs(args.save_file_dic, exist_ok=True)
     out_objs = []
+    start_index = args.start
     out_path = os.path.join(
         args.save_file_dic,
         f"{args.dataset_name}_{args.model_name.replace(':', '-')}_{args.start}_{args.end}_factors{suffix}.json"

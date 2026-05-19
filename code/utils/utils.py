@@ -2,12 +2,17 @@ import time
 import json
 from collections import defaultdict
 import argparse
+import httpx
 from openai import OpenAI
 from utils import config
 
 client_local = OpenAI(
     api_key=config.api_key,
-    base_url=config.base_url
+    base_url=config.base_url,
+    http_client=httpx.Client(
+        limits=httpx.Limits(max_connections=20, max_keepalive_connections=5, keepalive_expiry=30),
+        timeout=httpx.Timeout(timeout=120.0)
+    )
 )
 
 def ask_gpt(messages, use_temp=1, max_token=128, do_sample=True, model_name="gpt-4o-mini"):

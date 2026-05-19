@@ -19,6 +19,17 @@ from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 import logging
 
+# Custom JSON encoder to handle numpy types
+class NumpyEncoder(json.JSONEncoder):
+    def default(self, obj):
+        if isinstance(obj, np.integer):
+            return int(obj)
+        elif isinstance(obj, np.floating):
+            return float(obj)
+        elif isinstance(obj, np.ndarray):
+            return obj.tolist()
+        return super(NumpyEncoder, self).default(obj)
+
 # Download required NLTK data
 # try:
 #     nltk.data.find('tokenizers/punkt')
@@ -501,7 +512,7 @@ class HierarchicalConditionMapper:
                 f"Consider factors that could be logically connected, influenced by, or relevant to the condition. "
                 f"Think step by step about each factor's relevance, then provide your selection. "
                 f"If no factor has any reasonable connection, return an empty list [].\n"
-                f"Please respond with your reasoning followed by 'Final answer:' and a JSON object in this exact format: {{"answer": ["factor1", "factor2", ...]}}"
+                "Please respond with your reasoning followed by 'Final answer:' and a JSON object in this exact format: {\"answer\": [\"factor1\", \"factor2\", ...]}"
             )
 
             messages = [
@@ -932,6 +943,8 @@ def parse_args():
 
 def main():
     args = parse_args()
+    # Override global config.dataset_name with the command-line argument
+    config.dataset_name = args.dataset_name
     suffix = ''
     # Set logging level based on argument
     numeric_level = getattr(logging, args.log_level.upper(), None)
@@ -1066,7 +1079,8 @@ def main():
         if clustering_applied and 'clustering_stats' in factor_data and factor_data['clustering_stats'].get('initial_clusters'):
             # Get both initial and pruned clusters from clustering results
             initial_clusters = factor_data['clustering_stats']['initial_clusters']
-            pruned_clusters = factor_data['clustering_stats'].get('pruned_clusters', {})
+            # pruned_clusters is at top level, not in clustering_stats
+            pruned_clusters = factor_data.get('pruned_clusters', {})
             factor_statement_mapping = factor_data['factor_statement_mapping']
             # Get unclustered factors - directly use factors_before_clustering (all original factors without topics)
             unclustered_factors = factor_data.get('factors_before_clustering', [])
@@ -1147,7 +1161,7 @@ def main():
         processed_count += 1
 
         with open(out_path, 'w', encoding='utf-8') as f:
-            json.dump(out_objs, f, ensure_ascii=False, indent=2)
+            json.dump(out_objs, f, ensure_ascii=False, indent=2, cls=NumpyEncoder)
 
         # Log processing statistics
         total_conditions = len(conditions)
@@ -1164,7 +1178,7 @@ def main():
 
     # Final save
     with open(out_path, 'w', encoding='utf-8') as f:
-        json.dump(out_objs, f, ensure_ascii=False, indent=2)
+        json.dump(out_objs, f, ensure_ascii=False, indent=2, cls=NumpyEncoder)
 
     logger.info(f"🎉 Processing complete! Total {processed_count} scenarios processed")
     logger.info(f"💾 Results saved to: {out_path}")

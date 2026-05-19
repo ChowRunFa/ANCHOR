@@ -19,16 +19,30 @@ from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 import logging
 
+# Custom JSON encoder to handle numpy types
+class NumpyEncoder(json.JSONEncoder):
+    def default(self, obj):
+        if isinstance(obj, np.integer):
+            return int(obj)
+        elif isinstance(obj, np.floating):
+            return float(obj)
+        elif isinstance(obj, np.ndarray):
+            return obj.tolist()
+        return super(NumpyEncoder, self).default(obj)
+
 # Download required NLTK data
-# try:
-#     nltk.data.find('tokenizers/punkt')
-# except LookupError:
-#     nltk.download('punkt')
-#
-# try:
-#     nltk.data.find('corpora/stopwords')
-# except LookupError:
-#     nltk.download('stopwords')
+try:
+    nltk.data.find('tokenizers/punkt')
+except LookupError:
+    nltk.download('punkt')
+try:
+    nltk.data.find('tokenizers/punkt_tab')
+except LookupError:
+    nltk.download('punkt_tab')
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords')
 
 from utils import config
 from utils.prompt_shots import MAPPING_VOTE_SHOT, MAPPING_REFLECTION_SHOT
@@ -1057,7 +1071,8 @@ def main():
         if clustering_applied and 'clustering_stats' in factor_data and factor_data['clustering_stats'].get('initial_clusters'):
             # Get both initial and pruned clusters from clustering results
             initial_clusters = factor_data['clustering_stats']['initial_clusters']
-            pruned_clusters = factor_data['clustering_stats'].get('pruned_clusters', {})
+            # pruned_clusters is at top level, not in clustering_stats
+            pruned_clusters = factor_data.get('pruned_clusters', {})
             
             # Get unclustered factors - directly use factors_before_clustering (all original factors without topics)
             unclustered_factors = factor_data.get('factors_before_clustering', [])
@@ -1175,7 +1190,7 @@ def main():
         processed_count += 1
 
         with open(out_path, 'w', encoding='utf-8') as f:
-            json.dump(out_objs, f, ensure_ascii=False, indent=2)
+            json.dump(out_objs, f, ensure_ascii=False, indent=2, cls=NumpyEncoder)
 
         # Log processing statistics
         total_conditions = len(conditions)
@@ -1192,7 +1207,7 @@ def main():
 
     # Final save
     with open(out_path, 'w', encoding='utf-8') as f:
-        json.dump(out_objs, f, ensure_ascii=False, indent=2)
+        json.dump(out_objs, f, ensure_ascii=False, indent=2, cls=NumpyEncoder)
 
     logger.info(f"🎉 Processing completed! Total processed {processed_count} scenarios")
     logger.info(f"💾 Results saved to: {out_path}")

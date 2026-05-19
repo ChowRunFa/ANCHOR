@@ -1,37 +1,23 @@
+# ============================================================
+# ANCHOR 配置文件 — 使用前请根据实际环境修改以下参数
+# ============================================================
+
+# ---------- Sentence-Transformers 嵌入模型路径 ----------
+# 用于 Stage 1 (因子聚类) 和 Stage 2 (KNN 检索)
+# 需要下载 all-MiniLM-L6-v2 模型到本地路径，参见 README.md
 MiniLM_L6_PATH = '/mnt/models/LLMs/all-MiniLM-L6-v2'
 
+# ---------- 数据集选择 ----------
+# 可选: common2sense, plasma, today, cnn, xsum, covid, expertqa
+dataset_name = "common2sense"
 
+# ---------- 数据与输出目录 ----------
+# 相对路径，基于 code/run/ 目录
+dataset_file_dic = "../../data/"
+save_file_dic = "./results/"
 
-dataset_name="common2sense"
-# dataset_name="plasma"
-# dataset_name="today"
-# dataset_name="cnn"
-# dataset_name="xsum"
-# dataset_name="covid"
-# dataset_name="expertqa"
-
-
-
-dataset_file_dic=f"../../data/"
-save_file_dic=f"./results/"
-
-
-# model_name = 'gpt-4'
-# model_name = 'qwen2.5:32b'
-model_name = 'qwen2.5:72b'
-# model_name='deepseek-chat'
-
-base_url_list = ['XXXX',]
-api_key_list =['']
-
-if 'gpt' in model_name:
-    api_key = api_key_list[0]
-    base_url = base_url_list[0]
-elif 'deepseek' in model_name:
-    api_key = api_key_list[1][0] if isinstance(api_key_list[1], tuple) else api_key_list[1]
-    base_url=base_url_list[1]
-else:
-    api_key=api_key_list[2],
-    base_url=base_url_list[2]
-
-
+# ---------- LLM API 配置 ----------
+# 使用 OpenAI 兼容接口 (如 gpt-4o-mini / 本地 vLLM 服务 等)
+model_name = 'gpt-4o-mini'
+base_url = 'https://models-proxy.stepfun-inc.com/v1'   # 替换为你的 API 地址
+api_key = 'your-api-key-here'                           # 替换为你的 API Key
